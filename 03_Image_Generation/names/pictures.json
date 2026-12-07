@@ -1,0 +1,18 @@
+{
+  "variant_a_1": {
+    "prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot",
+    "model": "gpt-image-2"
+  },
+  "variant_a_2": {
+    "prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot",
+    "model": "gpt-image-2"
+  },
+  "variant_b_1": {
+    "prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot",
+    "model": "gpt-image-2"
+  },
+  "variant_b_2": {
+    "prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot",
+    "model": "gpt-image-2"
+  }
+}
